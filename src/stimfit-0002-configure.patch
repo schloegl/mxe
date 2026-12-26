@@ -1,0 +1,14 @@
+diff --git a/configure.ac b/configure.ac
+index 15668071..cf69c9e3 100644
+--- a/configure.ac
++++ b/configure.ac
+@@ -155,9 +155,6 @@ AS_HELP_STRING([--with-lapack-lib=LAPACKLIB],[Provide full path to custom lapack
+ ])
+ 
+ AC_CHECK_LIB([fftw3], [fftw_malloc], HAVE_FFTW3="yes")
+-if test "${HAVE_FFTW3}" != "yes" ; then
+-    AC_MSG_ERROR([Couldn't find fftw3.])
+-fi
+ 
+ if test "$LAPACKLIB" = ""; then
+     if test "$STFKERNEL" = "darwin" ; then
